@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>VOID — сайты, Telegram-боты и автоматизация</title>
+  <meta name="description" content="Портфолио независимого разработчика VOID. Откройте магазин кофе, попробуйте запись в салон, сравните прайсы и рассчитайте прибыль.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="VOID — портфолио разработчика">
+  <meta property="og:description" content="Сайты, Telegram-боты и автоматизация. Четыре проекта, которые можно попробовать прямо в браузере.">
+  <meta property="og:image" content="https://gachisage.github.io/void/void.jpg">
+  <meta property="og:image:alt" content="Тёмный маскот VOID на фоне сиреневой луны">
+  <meta property="og:url" content="https://gachisage.github.io/void/">
+  <meta name="theme-color" content="#060609">
+  <link rel="icon" href="./mark.svg">
+  <link rel="preload" href="./eclipse.webp" as="image" fetchpriority="high">
+  <script type="module" crossorigin src="./assets/portfolio-o82Xn4zA.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/contact-BsqzKH5M.js">
+  <link rel="stylesheet" crossorigin href="./assets/portfolio-CQ6s8v9Z.css">
+</head>
+<body>
+<svg class="sprites" aria-hidden="true" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="type" viewBox="0 0 564 144">
+    <path fill="currentColor" fill-rule="evenodd" d="M0 4H52L86 99L120 4H170L111 140H59Z
+    M245 0C297 0 333 26 333 72S297 144 245 144S157 118 157 72S193 0 245 0Z
+    M245 37C221 37 205 49 205 72S221 107 245 107S285 95 285 72S269 37 245 37Z
+    M343 4H391V140H343Z M405 4H479C534 4 564 28 564 72S534 140 479 140H405Z
+    M452 40V104H478C503 104 516 94 516 72S503 40 478 40Z"/>
+  </symbol>
+  <symbol id="vortex" viewBox="0 0 64 64"><g stroke="currentColor" stroke-width="2.1" fill="none"><ellipse cx="32" cy="32" rx="28" ry="12.2" transform="rotate(0 32 32)"/><ellipse cx="32" cy="32" rx="28" ry="12.2" transform="rotate(18 32 32)"/><ellipse cx="32" cy="32" rx="28" ry="12.2" transform="rotate(36 32 32)"/><ellipse cx="32" cy="32" rx="28" ry="12.2" transform="rotate(54 32 32)"/><ellipse cx="32" cy="32" rx="28" ry="12.2" transform="rotate(72 32 32)"/><ellipse cx="32" cy="32" rx="28" ry="12.2" transform="rotate(90 32 32)"/><ellipse cx="32" cy="32" rx="28" ry="12.2" transform="rotate(108 32 32)"/><ellipse cx="32" cy="32" rx="28" ry="12.2" transform="rotate(126 32 32)"/><ellipse cx="32" cy="32" rx="28" ry="12.2" transform="rotate(144 32 32)"/><ellipse cx="32" cy="32" rx="28" ry="12.2" transform="rotate(162 32 32)"/></g></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12H21M13 4L21 12L13 20"/></symbol>
+  <symbol id="diag" viewBox="0 0 24 24"><path d="M4.5 19.5L19 5M5 5H19V19"/></symbol>
+  <symbol id="spark" viewBox="0 0 32 32"><path fill="currentColor" stroke="none" d="M16 0Q17 15 32 16Q17 17 16 32Q15 17 0 16Q15 15 16 0"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3" d="M8 5V19M16 5V19"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M6 4L21 12 6 20Z"/></symbol>
+  <symbol id="grid" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M3 3h7.5v7.5H3zM13.5 3H21v7.5h-7.5zM3 13.5h7.5V21H3zM13.5 13.5H21V21h-7.5z"/></symbol>
+  <symbol id="list" viewBox="0 0 24 24"><path d="M3 5H21M3 12H21M3 19H21"/></symbol>
+</svg>
+<a class="skip" href="#work">Перейти к проектам</a>
+<main>
+<section id="home" aria-label="VOID">
+  <header class="mast">
+    <a href="#home" class="brand" aria-label="VOID, на главную"><svg class="icon" aria-hidden="true"><use href="#vortex"/></svg><svg viewBox="0 0 564 144" class="smalltype" aria-hidden="true"><use href="#type"/></svg></a>
+    <nav id="links" aria-label="Разделы сайта">
+      <a href="#work">Проекты<sup>04</sup></a><a href="#services">Услуги</a><a href="#about">Обо мне</a>
+    </nav>
+    <a class="telegram" href="https://t.me/xissy" target="_blank" rel="noopener">Telegram <svg class="icon" aria-hidden="true"><use href="#diag"/></svg></a>
+    <button id="menu" aria-label="Меню" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
+  </header>
+  <div class="sky" aria-hidden="true">
+    <div class="frame">
+      <img class="plate current" src="./eclipse.webp" width="1672" height="941" alt="" fetchpriority="high">
+      <img class="plate" src="./gravity.webp" width="1672" height="941" alt="" fetchpriority="low">
+      <img class="plate" src="./flare.webp" width="1672" height="941" alt="" fetchpriority="low">
+      <canvas id="particles"></canvas>
+    </div>
+  </div>
+  <div class="lead">
+    <div class="available"><i></i>Беру новые проекты</div>
+    <h1>
+      <span class="sr">VOID</span>
+      <svg class="display" viewBox="0 0 564 144" aria-hidden="true">
+        <g transform="rotate(-29 245 72)">
+          <path d="M132 72a113 24 0 0 1 226 0" fill="none" stroke="var(--tone)" stroke-width="2"/>
+        </g>
+        <use href="#type" width="564" height="144"/>
+        <g transform="rotate(-29 245 72)">
+          <path d="M132 72A113 24 0 0 0 358 72C352 98 151 107 132 72Z" fill="#09080d"/>
+          <path d="M132 72C135 105 359 103 358 72C349 99 143 97 132 72Z" fill="var(--tone)"/>
+          <path d="M132 72a113 24 0 0 0 226 0" fill="none" stroke="var(--tone)" stroke-width="1.5"/>
+        </g>
+        <g class="flare"><use href="#spark" x="304" y="-17" width="34" height="34"/></g>
+      </svg>
+    </h1>
+    <p>Сайты, Telegram-боты<br>и автоматизация для бизнеса</p>
+    <a href="#work" class="pill">Смотреть проекты <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
+  <div class="lower">
+    <button id="motion" aria-pressed="true" title="Остановить анимацию" hidden>
+      <span class="circle"><svg class="icon" aria-hidden="true"><use href="#pause"/></svg><svg class="icon" aria-hidden="true"><use href="#play"/></svg></span>
+      <span class="motion-copy">Анимация</span>
+    </button>
+    <div class="scenes" role="group" aria-label="Сменить сцену">
+      <div class="index" aria-hidden="true"><span id="num">01</span><span class="track"><i></i></span>03</div>
+      <span id="scene-title" aria-live="polite" aria-atomic="true">Затмение</span>
+      <button class="circle prev" aria-label="Предыдущая сцена"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+      <button class="circle next" aria-label="Следующая сцена"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </div>
+</section>
+<section class="shell" id="work">
+  <div class="section-top">
+    <h2>Проекты<sup>04</sup></h2>
+    <div class="modes" role="group" aria-label="Вид проектов">
+      <button data-layout="gallery" aria-pressed="true" title="Карточки" aria-label="Карточки"><svg class="icon" aria-hidden="true"><use href="#grid"/></svg></button>
+      <button data-layout="list" aria-pressed="false" title="Список" aria-label="Список"><svg class="icon" aria-hidden="true"><use href="#list"/></svg></button>
+    </div>
+  </div>
+  <div id="collection" data-layout="gallery">
+<article class="project coffee" id="case-coffee">
+<a class="spread" href="./zerno/" aria-label="Зерно — В магазин">
+<div class="copy">
+<div class="case-tag"><span class="case-number">01</span> Кофейный магазин</div>
+<h3>Зерно</h3>
+<p>Подберите сорт, закажите две пачки с разным помолом и посмотрите, как меняется стоимость доставки.</p>
+<span class="open">В магазин <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18" aria-hidden="true"><path d="M3 17 17 3M3 3h14v14"/></svg></span>
+</div>
+<div class="visual"><img width="1536" height="1024" src="./coffee.webp" loading="lazy" alt="Сайт магазина"><div class="glow"></div></div>
+</a></article>
+<article class="project salon" id="case-salon">
+<a class="spread" href="./salon/" aria-label="Лила — Начать диалог">
+<div class="copy">
+<div class="case-tag"><span class="case-number">02</span> Бот для записи</div>
+<h3>Лила</h3>
+<p>Запишитесь к мастеру в чате и найдите себя в расписании салона. Попробуйте перенести визит.</p>
+<span class="open">Начать диалог <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18" aria-hidden="true"><path d="M3 17 17 3M3 3h14v14"/></svg></span>
+</div>
+<div class="visual"><img width="1536" height="1024" src="./salon.webp" loading="lazy" alt="Чат и расписание"><div class="glow"></div></div>
+</a></article>
+<article class="project prices" id="case-prices">
+<a class="spread" href="./prices/" aria-label="PriceMerge — Сверить файлы">
+<div class="copy">
+<div class="case-tag"><span class="case-number">03</span> Автоматизация</div>
+<h3>PriceMerge</h3>
+<p>Загрузите прайсы двух поставщиков. Сервис сверит артикулы, выберет доступные товары и соберёт CSV для WooCommerce.</p>
+<span class="open">Сверить файлы <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18" aria-hidden="true"><path d="M3 17 17 3M3 3h14v14"/></svg></span>
+</div>
+<div class="visual"><img width="1536" height="1024" src="./prices.webp" loading="lazy" alt="Обработка CSV"><div class="glow"></div></div>
+</a></article>
+<article class="project promo" id="case-promo">
+<a class="spread" href="./promo/" aria-label="Маржа — Рассчитать">
+<div class="copy">
+<div class="case-tag"><span class="case-number">04</span> Аналитика продаж</div>
+<h3>Маржа</h3>
+<p>Проверьте, как скидка повлияет на прибыль и сколько нужно продать, чтобы сохранить доход от продаж.</p>
+<span class="open">Рассчитать <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18" aria-hidden="true"><path d="M3 17 17 3M3 3h14v14"/></svg></span>
+</div>
+<div class="visual"><img width="1536" height="1024" src="./promo.webp" loading="lazy" alt="Калькулятор скидок"><div class="glow"></div></div>
+</a></article>
+  </div>
+</section>
+<section class="shell" id="services">
+  <div class="section-top"><h2>Услуги</h2><svg class="icon" aria-hidden="true"><use href="#vortex"/></svg></div>
+  <details name="services">
+    <summary><span class="serial">01</span>Сайты и магазины<span class="plus"></span></summary>
+    <div class="service-info"><p>Спроектирую путь от первого экрана до заказа. Сделаю каталог, корзину и оформление. Настрою отправку заявок в Telegram или CRM.</p>
+    <a href="https://t.me/xissy" data-topic="coffee" target="_blank" rel="noopener">Обсудить в Telegram <svg class="icon" aria-hidden="true"><use href="#diag"/></svg></a></div>
+  </details>
+  <details name="services">
+    <summary><span class="serial">02</span>Telegram-боты<span class="plus"></span></summary>
+    <div class="service-info"><p>Соберу сценарий диалога, в котором клиент выбирает услугу, время и получает подтверждение. Подключу расписание, переносы и напоминания.</p>
+    <a href="https://t.me/xissy" data-topic="salon" target="_blank" rel="noopener">Обсудить в Telegram <svg class="icon" aria-hidden="true"><use href="#diag"/></svg></a></div>
+  </details>
+  <details name="services">
+    <summary><span class="serial">03</span>Автоматизация<span class="plus"></span></summary>
+    <div class="service-info"><p>Свяжу таблицы, каталог и учётную систему. Скрипт сопоставит артикулы, обновит цены и покажет, какие строки нужно проверить вручную.</p>
+    <a href="https://t.me/xissy" data-topic="prices" target="_blank" rel="noopener">Обсудить в Telegram <svg class="icon" aria-hidden="true"><use href="#diag"/></svg></a></div>
+  </details>
+  <details name="services">
+    <summary><span class="serial">04</span>Калькуляторы и отчёты<span class="plus"></span></summary>
+    <div class="service-info"><p>Перенесу расчёты из вашей таблицы в веб-интерфейс. Можно будет менять условия сделки и сразу видеть, что происходит с прибылью.</p>
+    <a href="https://t.me/xissy" data-topic="promo" target="_blank" rel="noopener">Обсудить в Telegram <svg class="icon" aria-hidden="true"><use href="#diag"/></svg></a></div>
+  </details>
+</section>
+<section id="about" class="shell">
+  <div class="bio">
+    <div class="kicker"><svg class="icon" aria-hidden="true"><use href="#spark"/></svg>Обо мне</div>
+    <h2>Кто за VOID<span>?</span></h2>
+  </div>
+  <div class="bio-copy">
+    <p>Я Роман, независимый разработчик. Под именем VOID делаю сайты и инструменты для бизнеса. С первого сообщения до запуска вы общаетесь со мной напрямую.</p>
+    <p>Покажите, как сейчас принимаете заказы или ведёте расчёты. Предложу решение, согласуем стоимость и сроки. Сначала покажу рабочий сценарий, а после запуска передам код и инструкцию.</p>
+  </div>
+</section>
+</main>
+<footer id="contact">
+  <div class="shell">
+    <div class="available"><i></i>На связи в Telegram</div>
+    <h2>Есть идея<span>?</span></h2>
+    <a class="pill" href="https://t.me/xissy" target="_blank" rel="noopener">Написать @xissy <svg class="icon" aria-hidden="true"><use href="#diag"/></svg></a>
+    <div class="base"><a href="#home" class="brand" aria-label="VOID, на главную"><svg class="icon" aria-hidden="true"><use href="#vortex"/></svg><svg viewBox="0 0 564 144" class="smalltype" aria-hidden="true"><use href="#type"/></svg></a><a class="back" href="#home">Наверх <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+  </div>
+</footer>
+</body></html>

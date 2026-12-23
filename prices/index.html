@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PriceMerge — сверка прайсов</title>  <script type="module" crossorigin src="../assets/prices-CHb6dqgA.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/contact-BsqzKH5M.js">
+  <link rel="modulepreload" crossorigin href="../assets/common-DLnYUHm-.js">
+  <link rel="stylesheet" crossorigin href="../assets/common-CWABTblt.css">
+  <link rel="stylesheet" crossorigin href="../assets/prices-CKqQGkYf.css">
+</head><body>
+<main>
+<header><div class="brand"><svg viewBox="0 0 42 42" width="38" height="38"><rect width="42" height="42" fill="#16382f" rx="12"/><path d="M10 12h4q5 0 7 9t7 9h4M10 30h4q5 0 7-9t7-9h4" fill="none" stroke="#90f7bb" stroke-width="4"/></svg>PriceMerge</div><button id="reset">↺ Загрузить пример</button></header>
+<section class="hero"><div><small>Поставки　/　WooCommerce</small><h1>Сверка прайсов</h1>
+<p>Выбираем минимальную цену среди товаров в наличии. При равной цене берём больший остаток.</p></div></section>
+<div class="work">
+<section class="input box"><h2>Поставщики</h2>
+<p>Загрузите два файла или измените строки примера. Данные останутся в браузере.</p>
+<div id="suppliers"></div>
+<details><summary>Формат файлов</summary><p>CSV в UTF-8 до 1 МБ и 5 000 строк на поставщика. Разделитель — точка с запятой, табуляция или запятая. Обязательные заголовки — Артикул, Цена, Остаток. Для дробных цен с запятой используйте «;» между полями.</p></details>
+<p id="error" role="alert"></p>
+<button class="solid" id="merge">Сверить прайсы　→</button></section>
+<section class="box output">
+<div class="row"><h2>Результат</h2><span id="status" role="status"></span></div>
+<div class="kpis"></div>
+<div class="tabs"><button data-tab="catalog" aria-pressed="true">Каталог</button><button data-tab="review">На проверку</button><button data-tab="sources">Источники</button></div>
+<div class="table"><table></table></div>
+<div class="row paging"><span id="range"></span><div><button id="left" aria-label="Предыдущая страница">←</button><button id="right" aria-label="Следующая страница">→</button></div></div>
+<p id="hint"></p><button id="export" class="solid"></button>
+</section>
+</div></main></body></html>
